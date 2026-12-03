@@ -1,29 +1,12 @@
 import type { Metadata } from "next";
-import { Poppins, Aleo, Source_Code_Pro } from "next/font/google";
 
 import "./globals.css";
 
-const sourceCodePro = Source_Code_Pro({
-  subsets: ["latin"],
-  variable: "--font-source-code-mono",
-  weight: ["400", "600"],
-});
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  variable: "--font-poppins-sans",
-  weight: ["400", "500", "600", "700"],
-});
-
-const aleo = Aleo({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
-
-
 export const metadata: Metadata = {
-  title: "Next.js on Pantheon",
-  description: "Welcome to Next.js on Pantheon",
+  title: "Service Temporarily Unavailable | University of Denver",
+  description:
+    "This University of Denver website is temporarily unavailable. Please try again shortly.",
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({
@@ -33,11 +16,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${poppins.variable} ${sourceCodePro.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <head>
+        {/* DU brand fonts: Neue Haas Unica and Sole Serif (Adobe Fonts) */}
+        <link rel="preconnect" href="https://use.typekit.net" crossOrigin="" />
+        <link rel="stylesheet" href="https://use.typekit.net/tir4vjc.css" />
+      </head>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
