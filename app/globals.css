@@ -1,35 +1,37 @@
 @import "tailwindcss";
 
+/*
+ * University of Denver brand palette
+ * https://www.du.edu/university-relations/style-guides/visual/colors
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --muted: #3333333;
-  --border: #e5e5e5;
-  --surface: #fafafa;
-  --btn-bg: rgb(255, 220, 40);
-  --btn-fg: #00000;
-  --btn-outline-bg: transparent;
-  --btn-outline-fg: #171717;
-  --btn-outline-border: #d4d4d4;
+  --du-crimson: #ba0c2f;
+  --du-gold: #a89968;
+  --du-gold-tint: #ccba8c;
+  --du-light-gold: #d5d2c5;
+  --du-dark-grey: #54565b;
+  --du-white: #ffffff;
+  --du-black: #000000;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--muted);
-  --color-border: var(--border);
-  --color-surface: var(--surface);
-  --color-btn-bg: var(--btn-bg);
-  --color-btn-fg: var(--btn-fg);
-  --color-btn-outline-bg: var(--btn-outline-bg);
-  --color-btn-outline-fg: var(--btn-outline-fg);
-  --color-btn-outline-border: var(--btn-outline-border);
-  --font-sans: var(--font-poppins-sans);
-  --font-mono: var(--font-source-code-mono);
+  --color-du-crimson: var(--du-crimson);
+  --color-du-gold: var(--du-gold);
+  --color-du-gold-tint: var(--du-gold-tint);
+  --color-du-light-gold: var(--du-light-gold);
+  --color-du-dark-grey: var(--du-dark-grey);
+
+  /*
+   * DU brand fonts, loaded from https://use.typekit.net/tir4vjc.css
+   * https://www.du.edu/university-relations/style-guides/visual/fonts
+   */
+  --font-sans: "neue-haas-unica", Arial, sans-serif;
+  --font-serif: "sole-serif-small-variable", Garamond, serif;
+  --font-serif-display: "sole-serif-titling-variable", Garamond, serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--du-white);
+  color: var(--du-black);
   font-family: var(--font-sans);
 }
